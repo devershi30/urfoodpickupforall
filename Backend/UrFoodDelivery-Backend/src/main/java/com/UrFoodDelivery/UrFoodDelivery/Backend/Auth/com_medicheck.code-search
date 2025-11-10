@@ -1,0 +1,37 @@
+# Query: com.medicheck
+# ContextLines: 1
+
+13 results - 5 files
+
+Backend\UrFoodDelivery-Backend\src\main\java\com\UrFoodDelivery\UrFoodDelivery\Backend\Auth\CustomUserDetailsService.java:
+  4  import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.UsersAccounts.Repository.AccountRepository;
+  5: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.Users.Entity.User;
+  6: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.Users.Repository.UserRepository;
+  7  import org.springframework.beans.factory.annotation.Autowired;
+
+Backend\UrFoodDelivery-Backend\src\main\java\com\UrFoodDelivery\UrFoodDelivery\Backend\BusinessLogic\UsersAccounts\Controller\UserController.java:
+  3  
+  4: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.DoctorApplications.entity.DoctorApplication;
+  5: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.DoctorApplications.service.DoctorsApplicationService;
+  6: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.Users.Entity.User;
+  7: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.Users.Service.UserService;
+  8: import com.UrFoodDelivery.UrFoodDelivery.Backend.BusinessLogic.Users.models.*;
+  9: import com.UrFoodDelivery.UrFoodDelivery.Backend.Utils.JwtUtil;
+  10  import jakarta.servlet.http.HttpServletRequest;
+
+Backend\UrFoodDelivery-Backend\src\main\java\com\UrFoodDelivery\UrFoodDelivery\Backend\Configs\JwtAuthenticationFilter.java:
+  4  
+  5: import com.UrFoodDelivery.UrFoodDelivery.Backend.Auth.AuthorizationTokens;
+  6: import com.UrFoodDelivery.UrFoodDelivery.Backend.Auth.AuthorizationTokensRepository;
+  7: import com.UrFoodDelivery.UrFoodDelivery.Backend.Utils.JwtUtil;
+  8  import jakarta.servlet.FilterChain;
+
+Backend\UrFoodDelivery-Backend\src\main\java\com\UrFoodDelivery\UrFoodDelivery\Backend\Configs\SecurityConfig.java:
+  4  
+  5: import com.UrFoodDelivery.UrFoodDelivery.Backend.Auth.CustomUserDetailsService;
+  6  import org.springframework.beans.factory.annotation.Autowired;
+
+Backend\UrFoodDelivery-Backend\src\main\java\com\UrFoodDelivery\UrFoodDelivery\Backend\Utils\JwtUtil.java:
+  4  
+  5: import com.UrFoodDelivery.UrFoodDelivery.Backend.Configs.SecurityConfig;
+  6  import io.jsonwebtoken.Jwts;
